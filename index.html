@@ -145,7 +145,7 @@
         .step-dots {
             display: flex;
             justify-content: center;
-            gap: 8px;
+            gap: 7px;
             margin-bottom: 16px;
         }
 
@@ -158,7 +158,7 @@
         }
 
         .dot.active {
-            width: 20px;
+            width: 18px;
             border-radius: 10px;
             background: var(--accent);
             box-shadow: 0 0 8px var(--accent-glow);
@@ -180,8 +180,8 @@
         }
 
         .message-text {
-            font-size: 0.95rem;
-            line-height: 1.65;
+            font-size: 0.96rem;
+            line-height: 1.68;
             color: rgba(255, 255, 255, 0.94);
             margin-bottom: 22px;
             text-align: left;
@@ -216,7 +216,7 @@
             font-weight: 600;
         }
 
-        /* Pantalla 5: Tarta protagonista */
+        /* Pantalla 6: Tarta protagonista */
         .cake-stage {
             padding: 12px 0 8px;
             display: flex;
@@ -350,6 +350,7 @@
                 <span class="dot"></span>
                 <span class="dot"></span>
                 <span class="dot"></span>
+                <span class="dot"></span>
             </div>
 
             <span class="badge">¡Feliz 21 Cumpleaños! · 15 de diciembre 🥂</span>
@@ -376,6 +377,7 @@
                 <span class="dot active"></span>
                 <span class="dot"></span>
                 <span class="dot"></span>
+                <span class="dot"></span>
             </div>
 
             <p class="confession-text">
@@ -386,7 +388,7 @@
         </div>
     </div>
 
-    <!-- PANTALLA 4: RESTO DE LA CARTA -->
+    <!-- PANTALLA 4: TEXTO LARGO -->
     <div class="screen" id="screen-4">
         <div class="glass-card">
             <div class="step-dots">
@@ -394,22 +396,42 @@
                 <span class="dot"></span>
                 <span class="dot active"></span>
                 <span class="dot"></span>
+                <span class="dot"></span>
             </div>
 
             <p class="message-text">
-                No te haces una idea de lo que me has cambiado la vida para bien cariño, no he tenido una época mas feliz en mi vida y de verdad, compartirla junto a ti es lo mejor que me puede haber pasado, no me arrepiento de absolutamente nada mi reina, espero que dentro de lo que cabe pases mañana un día super especial y si no es así lo intentare aunque este a casi 1000Km de ti, que mi amor por ti y lo que siento como si me tengo que montar en un cohete e ir a la luna solo por verte 5 minutos mi niña 🥹<br><br>
+                No te haces una idea de lo que me has cambiado la vida para bien cariño, no he tenido una época mas feliz en mi vida y de verdad, compartirla junto a ti es lo mejor que me puede haber pasado, no me arrepiento de absolutamente nada mi reina, espero que dentro de lo que cabe pases mañana un día super especial y si no es así lo intentare aunque este a casi 1000Km de ti, que mi amor por ti y lo que siento como si me tengo que montar en un cohete e ir a la luna solo por verte 5 minutos mi niña 🥹
+            </p>
+
+            <button class="btn" onclick="goToScreen(5, false)">Seguir leyendo 🩷</button>
+        </div>
+    </div>
+
+    <!-- PANTALLA 5: FUTURO Y CIERRE -->
+    <div class="screen" id="screen-5">
+        <div class="glass-card">
+            <div class="step-dots">
+                <span class="dot"></span>
+                <span class="dot"></span>
+                <span class="dot"></span>
+                <span class="dot active"></span>
+                <span class="dot"></span>
+            </div>
+
+            <p class="message-text">
                 Y para cuando nos demos cuenta estaremos los dos juntitos por siempre, sea donde sea y como sea, quiero compartir mil y una vidas contigo mi bby 🩷<br><br>
                 Ojalá este nuevo año venga cargado de todo lo bonito que te mereces mi reina. ¡Por muchos cumpleaños más celebrándolos juntos!
             </p>
 
-            <button class="btn" onclick="goToScreen(5, false)">Ir a tu tarta 🎂</button>
+            <button class="btn" onclick="goToScreen(6, false)">Ir a tu tarta 🎂</button>
         </div>
     </div>
 
-    <!-- PANTALLA 5: TARTA PROTAGONISTA Y VALE -->
-    <div class="screen" id="screen-5">
+    <!-- PANTALLA 6: TARTA PROTAGONISTA Y VALE -->
+    <div class="screen" id="screen-6">
         <div class="glass-card">
             <div class="step-dots">
+                <span class="dot"></span>
                 <span class="dot"></span>
                 <span class="dot"></span>
                 <span class="dot"></span>
