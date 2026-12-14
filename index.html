@@ -12,6 +12,7 @@
         :root {
             --bg-gradient: linear-gradient(135deg, #1a0b2e 0%, #3b1448 50%, #6b1d5c 100%);
             --accent: #ff4d8d;
+            --pink: #ff85b3;
             --accent-glow: rgba(255, 77, 141, 0.5);
             --gold: #ffd166;
             --card-bg: rgba(255, 255, 255, 0.1);
@@ -105,6 +106,17 @@
             background: linear-gradient(to right, #fff, var(--gold));
             -webkit-background-clip: text;
             -webkit-text-fill-color: transparent;
+        }
+
+        .pink-name {
+            background: linear-gradient(to right, #ff9ec4, #ff4d8d);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .pink-heart {
+            -webkit-text-fill-color: initial;
+            color: var(--pink);
         }
 
         p.subtitle {
@@ -280,7 +292,7 @@
     <div class="screen" id="screen-2">
         <div class="glass-card">
             <span class="badge">¡Feliz 21 Cumpleaños! · 15 de diciembre 🥂</span>
-            <h1>Para ti, Amalia 🩷</h1>
+            <h1>Para ti, <span class="pink-name">Amalia</span> <span class="pink-heart">🩷</span></h1>
 
             <div class="counter-box">
                 <div class="counter-label">Desde que nos conocimos el 15 de febrero</div>
@@ -288,8 +300,8 @@
             </div>
 
             <p class="message-text">
-                Hoy es tu día y quería hacerte algo especial para recordarte lo muchísimo que significas para mí. Gracias por cada risa, cada momento compartido y por hacer que todo a tu lado valga oro.<br><br>
-                Ojalá este nuevo año venga cargado de todo lo bonito que te mereces. ¡Por muchos cumpleaños más celebrándolos juntos!
+                Hoy es tu día y quería hacerte algo especial para recordarte lo muchísimo que significas para mí. Gracias por cada risa, cada momento compartido junto a ti, nuestros golpetazos, los descojones y sobre todo por ser tu misma, la chica de la que me enamore y sigo enamorado, cada dia mas.<br><br>
+                Ojalá este nuevo año venga cargado de todo lo bonito que te mereces mi reina. ¡Por muchos cumpleaños más celebrándolos juntos!
             </p>
 
             <!-- TARTA INTERACTIVA -->
@@ -304,7 +316,7 @@
             <!-- VALE SORPRESA AL SOPLAR LA VELA -->
             <div class="voucher" id="voucher">
                 <h3>🎟️ VALE REGALO DESBLOQUEADO</h3>
-                <p>Válido por una cena donde tú elijas + tu regalo especial cuando nos veamos. te quiero muchisimo "Păpușica mea" 🩷</p>
+                <p>Válido por una cena donde tú elijas + helado del burguer (como no) + tu regalo. te quiero muchisimo Păpușica mea 🩷</p>
             </div>
         </div>
     </div>
